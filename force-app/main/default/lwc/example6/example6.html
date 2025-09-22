@@ -1,0 +1,13 @@
+<template>
+    <lightning-card>
+        <lightning-button icon-name="utility:record_create" variant="brand" label="Create" onclick={createAccountHandler}></lightning-button>&nbsp;&nbsp;
+        <lightning-button icon-name="utility:note" variant="brand" label="Read" onclick={createRecordHandler}></lightning-button>&nbsp;&nbsp;
+        <lightning-button icon-name="utility:edit" variant="brand" label="Edit" onclick={createRecordHandler}></lightning-button>&nbsp;&nbsp;
+        <lightning-button icon-name="utility:delete" variant="brand" label="Delete" onclick={createRecordHandler}></lightning-button>&nbsp;&nbsp;
+
+        <lightning-input data-formfield="accountName" label="Enter Account Name"></lightning-input><br/>
+        <lightning-input data-formfield="accountType" label="Enter Account Type"></lightning-input><br/>
+        <lightning-input data-formfield="accountRating" label="Enter Account Rating"></lightning-input><br/>
+        <lightning-input data-formfield="accountSla" label="Enter Account SLA"></lightning-input><br/>
+    </lightning-card>
+</template>

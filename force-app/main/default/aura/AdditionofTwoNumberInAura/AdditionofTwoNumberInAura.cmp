@@ -1,0 +1,11 @@
+<aura:component implements="flexipage:availableForRecordHome,force:hasRecordId" access="global" >
+	<aura:attribute name="firstNumber" type="Decimal"></aura:attribute>
+    <aura:attribute name="secondNumber" type="Decimal"></aura:attribute>
+    <aura:attribute name="result" type="Decimal"></aura:attribute>
+    <lightning:card title="Addition of Two Number">
+        <lightning:input label="Enter First Number" type="number" value="{!v.firstNumber}" />
+        <lightning:input label="Enter second Number" type="number" value="{!v.secondNumber}" />
+        <lightning:button label="Add" onclick="{!c.addNumbers}" />
+    <p>Result:{!v.result}</p>
+    </lightning:card>
+</aura:component>

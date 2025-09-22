@@ -1,0 +1,12 @@
+<template>
+<lightning-button label="Load Account" onclick={handleLoadAccount}></lightning-button>
+<template if:true={accounts}>
+
+    <template for:each={accounts} for:item="acc">
+        <li key={acc.id}>
+            {acc.Name}
+        </li>
+    </template>
+
+</template>
+</template>

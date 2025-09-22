@@ -1,0 +1,22 @@
+<template>
+    Hi Welcome {firstName}{lastName}<br/>
+    Phone No {phoneNo}<br/>
+    Salary Amount {salaryAmount}<br/>
+    Show Flag {showFlag}<br/>
+    Date {currentDate}<br/>
+    Account.Name {Account.Name}<br/>
+    Account.Type {Account.Type}<br/>
+    Account.Rating {Account.Rating}<br/>
+    {MyMethod1}<br/>
+    {MyMethod2}<br/>
+    {MyMethod3}<br/>
+    <lightning-button label="Click" variant="brand" onclick={MyMethod4}></lightning-button>
+
+    <hr/>
+    <lightning-input name="fName" label="Enter your First Name" value={firstName} onkeyup={firstNameHandler}></lightning-input>
+    <lightning-input name="lName" label="Enter your Last Name" value={lastName} onkeyup={lastNameHandler}></lightning-input>
+    <hr/>
+    {lastName1}
+    <lightning-input name="lName" label="Enter your Last Name" value={lastName1} ></lightning-input>
+    <lightning-button name="lName" label="Click"   onclick={ShowData}></lightning-button>
+</template>

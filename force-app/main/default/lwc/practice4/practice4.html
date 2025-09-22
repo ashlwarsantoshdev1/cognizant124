@@ -1,0 +1,10 @@
+<template>
+<lightning-input value={name} label="Enter your Name" onchange={handleChangeEvent}></lightning-input>
+<p>Hello {name}</p>
+    <template if:true={isVisible}>
+    <h1>is Visible is True</h1>    
+    </template>
+    <template for:each={fruits} for:item="rec">
+        <li key={fruits}>{rec}</li>
+    </template>
+</template>

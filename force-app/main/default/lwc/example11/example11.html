@@ -1,0 +1,16 @@
+<template>
+    <lightning-button label="Toggle Text" onclick={handleToggle}></lightning-button>
+    <template if:true={isVisible}>
+        <p>This text is conditionally rendered.</p>
+    </template>
+    <!---Hello {greeting}
+    <lightning-input label="Enter your Name" value={greeting} onchange={handleChange}></lightning-input>
+    -->
+    <template  for:each={Items} for:item="item">
+        <li key={item.id}>{item.name}</li>
+    </template>
+    <lightning-button label="get Account Name" onclick={handleButtonClick}></lightning-button>
+    <template if:true={accountName}>
+        <p>Acount Name:{accountName}</p>
+    </template>
+</template>

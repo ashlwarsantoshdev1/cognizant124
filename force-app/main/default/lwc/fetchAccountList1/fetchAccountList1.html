@@ -1,0 +1,14 @@
+<template>
+   <lightning-card title="Fetch Account List Usign imperative method">
+    <template if:true={accounts}>
+    <ul>
+        <template for:each={accounts} for:item="account">
+        <li key={account.id}>{account.Name}</li>    
+        </template>
+    </ul>        
+    </template>
+    <template if:true={error}>
+        <p>Error :{error}</p>
+    </template>
+    </lightning-card>
+</template>

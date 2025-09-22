@@ -1,0 +1,8 @@
+<template>
+<lightning-card  variant="Narrow"  title="Addition of two Number" >
+    <lightning-input label="Enter first Number" type="number"  onchange={handleFirstNumber}></lightning-input>
+    <lightning-input label="Enter Second Number" type="number" onchange={handleSecondNumber}></lightning-input>
+    <lightning-button label="Add" onclick={AddNumbers}></lightning-button>
+    <p>Result: {result}</p>
+</lightning-card>
+</template>

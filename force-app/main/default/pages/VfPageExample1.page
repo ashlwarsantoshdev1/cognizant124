@@ -1,0 +1,7 @@
+<apex:page >  
+  <apex:pageBlock title="Address" >
+    <apex:pageBlockSection title="Office Address"></apex:pageBlockSection>
+  <apex:pageBlockSection title="Personel Address"></apex:pageBlockSection>
+  </apex:pageBlock>
+
+</apex:page>
